@@ -29,7 +29,9 @@ app.use(express.json());
 
 //create a todo 
 
-console.log("hello AWS")
+app.get("/", (req, res) =>{
+    res.send('hello AWS')
+})
 app.post("/todos", async(req, res)=>{
     try{
         const inputTodo = req.body.description;
